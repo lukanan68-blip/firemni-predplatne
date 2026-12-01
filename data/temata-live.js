@@ -1,6 +1,6 @@
 // Denní titulky k tématům -- generuje .github/scripts/refresh-temata.js.
 // Přepisuje se každý den celý, neupravovat ručně (změny by se ztratily).
-// Vygenerováno: 2026-11-30T16:49:01.022Z
+// Vygenerováno: 2026-12-01T23:43:13.326Z
 window.TEMATA_LIVE = {
   "doprava": {
     "titulek": "Vytažení muže o berlích ven na sníh: událost z brněnského nádraží řeší policie",
@@ -8,34 +8,34 @@ window.TEMATA_LIVE = {
     "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/46a/46a301fe-92b5-4445-bd0f-2dad5f86ce1f.jpeg",
     "region": "Brněnský deník"
   },
-  "bezpecnost": {
-    "titulek": "Vlak v Brně srazil člověka, má vážná zranění: omezená doprava na důležité trati",
-    "odkaz": "https://brnensky.denik.cz/nehody/brno-vlak-koleje-clovek-srazka-nehoda-cernovice-slatina-doprava/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=nehody",
-    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/da1/da1fecda-24ad-4006-bc3a-f79aa5b8ead6.jpeg",
+  "vystavba": {
+    "titulek": "Nová superporodnice v Brně: Projekt čekají úpravy, stavba má začít na konci 2027",
+    "odkaz": "https://brnensky.denik.cz/zpravy-region/brno-nova-superporodnice-stavba-fakultni-nemocnice-porody/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/58e/58e6690c-92a0-4a29-8c25-58b5fbf3b723.jpeg",
     "region": "Brněnský deník"
   },
   "verejne": {
-    "titulek": "Kauza strážníka Šerky: Kraj znovu zasáhl. Jde o odstupné i roli manželky",
-    "odkaz": "https://trebicsky.denik.cz/krimi/kauza-straznika-serky-kraj-znovu-zasahl-jde-o-odstupne-i-roli-manzelky/?utm_source=rss&utm_medium=feed-vse&utm_campaign=trebicsky.denik.cz&utm_content=krimi",
-    "obrazek": "https://trebicsky.denik.cz/images/api/image/1366x768/c1a/c1a5aa0a-187e-44a3-a244-916b7470d3db.jpeg",
-    "region": "Třebíčský deník"
+    "titulek": "Plzeňský kraj počítá v rozpočtu na příští rok se schodkem, pokryje ho z úspor",
+    "odkaz": "https://plzensky.denik.cz/zpravy-region/plzensky-kraj-rozpocet-2027-navrh-schodek-investice-dotace-uspory/?utm_source=rss&utm_medium=feed-vse&utm_campaign=plzensky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://plzensky.denik.cz/images/api/image/1366x768/739/739e1bfd-b1ce-4d5e-a9ca-0017c3bb6637.jpeg",
+    "region": "Plzeňský deník"
   },
-  "vystavba": {
-    "titulek": "Brnu vtiskl svými stavbami unikátní tvář. Rondo vydrželo i na tekutém podloží",
-    "odkaz": "https://brnensky.denik.cz/zpravy-region/brno-ivan-ruller-architekt-vyroci-rondo-smutecni-sin-vystaviste-pavilon-a/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/a4e/a4ec48e5-308c-4448-b2c7-c9df72b3ace8.jpeg",
-    "region": "Brněnský deník"
-  },
-  "investice": {
-    "titulek": "Jemnice přijde o pobočku VZP. Lidé budou dojíždět do okolních měst",
-    "odkaz": "https://trebicsky.denik.cz/zpravy-region/jemnice-prijde-o-pobocku-vzp-lide-budou-dojizdet-do-okolnich-mest/?utm_source=rss&utm_medium=feed-vse&utm_campaign=trebicsky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://trebicsky.denik.cz/images/api/image/1366x768/244/2447645f-cd56-4490-9f2c-b6f109ccfa5a.jpeg",
-    "region": "Třebíčský deník"
+  "bezpecnost": {
+    "titulek": "U Turnova havaroval armádní náklaďák chemiků. Zranili se dva vojáci",
+    "odkaz": "https://www.denik.cz/nehody/u-turnova-havaroval-armadni-nakladak-chemiku-zranili-se-dva-vojaci/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=nehody",
+    "obrazek": "https://www.denik.cz/images/api/image/1366x768/5f3/5f328464-fda4-475d-8c46-74c9a2a52d4f.jpeg",
+    "region": "celostátní"
   },
   "skolstvi": {
-    "titulek": "Střední uměleckoprůmyslová škola Jihlava-Helenín má novou ředitelku",
-    "odkaz": "https://jihlavsky.denik.cz/zpravy-region/stredni-umeleckoprumyslova-skola-jihlava-ma-novou-reditelku-janu-fialovou/?utm_source=rss&utm_medium=feed-vse&utm_campaign=jihlavsky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://jihlavsky.denik.cz/images/api/image/1366x768/d95/d95d9ba0-2e46-42b2-a3e3-825b13df291f.jpeg",
-    "region": "Jihlavský deník"
+    "titulek": "Vím, kde jsou těla tří českých studentů, co zmizeli v Albánii, říká spisovatel",
+    "odkaz": "https://www.denik.cz/historie/zmizeni-ceskych-studentu-v-albanii-josef-habas-urban/?utm_source=rss&utm_medium=feed-vse&utm_campaign=pardubicky.denik.cz&utm_content=historie",
+    "obrazek": "https://pardubicky.denik.cz/images/api/image/1366x768/caa/caaedbe6-30ac-4cf6-aebd-a6121c702078.jpeg",
+    "region": "Pardubický deník"
+  },
+  "investice": {
+    "titulek": "Vodárny Kladno - Mělník zdraží vodu, důvodem jsou investice do kapacity zdrojů",
+    "odkaz": "https://kladensky.denik.cz/zpravy-region/vodarny-kladno-melnik-zdrazi-vodu-duvodem-jsou-investice-do-kapacity-zdroju/?utm_source=rss&utm_medium=feed-vse&utm_campaign=kladensky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://kladensky.denik.cz/images/api/image/1366x768/fa2/fa260d32-644a-4502-a598-7a810995b3e4.jpeg",
+    "region": "Kladenský deník"
   }
 };
