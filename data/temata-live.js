@@ -1,12 +1,18 @@
 // Denní titulky k tématům -- generuje .github/scripts/refresh-temata.js.
 // Přepisuje se každý den celý, neupravovat ručně (změny by se ztratily).
-// Vygenerováno: 2026-12-01T23:43:13.326Z
+// Vygenerováno: 2026-12-03T04:50:53.699Z
 window.TEMATA_LIVE = {
   "doprava": {
-    "titulek": "Vytažení muže o berlích ven na sníh: událost z brněnského nádraží řeší policie",
-    "odkaz": "https://brnensky.denik.cz/zpravy-region/brno-hlavni-nadrazi-muz-berle-vytazeni-snih-video-vysetrovani-policie/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/46a/46a301fe-92b5-4445-bd0f-2dad5f86ce1f.jpeg",
+    "titulek": "Posílené spoje kvůli plným vlakům ze Zastávky zůstanou. Lidé přesedli z autobusů",
+    "odkaz": "https://brnensky.denik.cz/zpravy-region/posileni-spoju-ze-zastavky-do-brna-zustane-kordis-jihomoravsky-kraj-vlak-zeleznice-doprava/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/3f7/3f775875-f72f-404f-9303-b37cd5582be7.jpeg",
     "region": "Brněnský deník"
+  },
+  "investice": {
+    "titulek": "Investice za 1,8 miliardy. Deník zmapoval nejdražší projekty Liberce",
+    "odkaz": "https://liberecky.denik.cz/zpravy-region/liberec-bazen-elektrobusy-lanovka-jested-uran/?utm_source=rss&utm_medium=feed-vse&utm_campaign=liberecky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://liberecky.denik.cz/images/api/image/1366x768/39d/39dcae36-d99b-48de-a4b9-07cde69824f2.jpeg",
+    "region": "Liberecký deník"
   },
   "vystavba": {
     "titulek": "Nová superporodnice v Brně: Projekt čekají úpravy, stavba má začít na konci 2027",
@@ -14,28 +20,22 @@ window.TEMATA_LIVE = {
     "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/58e/58e6690c-92a0-4a29-8c25-58b5fbf3b723.jpeg",
     "region": "Brněnský deník"
   },
-  "verejne": {
-    "titulek": "Plzeňský kraj počítá v rozpočtu na příští rok se schodkem, pokryje ho z úspor",
-    "odkaz": "https://plzensky.denik.cz/zpravy-region/plzensky-kraj-rozpocet-2027-navrh-schodek-investice-dotace-uspory/?utm_source=rss&utm_medium=feed-vse&utm_campaign=plzensky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://plzensky.denik.cz/images/api/image/1366x768/739/739e1bfd-b1ce-4d5e-a9ca-0017c3bb6637.jpeg",
+  "bezpecnost": {
+    "titulek": "Nedáme ji! Útulek svádí soudní bitvu o fenku, která byla vyhublá a asi i týraná",
+    "odkaz": "https://klatovsky.denik.cz/krimi/nedame-vam-ji-utulek-klatovy-soudni-bitva-o-fenku/?utm_source=rss&utm_medium=feed-vse&utm_campaign=plzensky.denik.cz&utm_content=krimi",
+    "obrazek": "https://plzensky.denik.cz/images/api/image/1366x768/e64/e6487353-1fc0-4478-87c8-aaae4c87280b.jpeg",
     "region": "Plzeňský deník"
   },
-  "bezpecnost": {
-    "titulek": "U Turnova havaroval armádní náklaďák chemiků. Zranili se dva vojáci",
-    "odkaz": "https://www.denik.cz/nehody/u-turnova-havaroval-armadni-nakladak-chemiku-zranili-se-dva-vojaci/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=nehody",
-    "obrazek": "https://www.denik.cz/images/api/image/1366x768/5f3/5f328464-fda4-475d-8c46-74c9a2a52d4f.jpeg",
-    "region": "celostátní"
+  "verejne": {
+    "titulek": "Zlínský kraj chce přilákat zahraniční talenty. Pomoci mají technologické startup",
+    "odkaz": "https://zlinsky.denik.cz/zpravy-region/zlin-zlinsky-kraj-chce-prilakat-zahranicni-talenty-pomoci-maji-technologicke-startup/?utm_source=rss&utm_medium=feed-vse&utm_campaign=zlinsky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://zlinsky.denik.cz/images/api/image/1366x768/b66/b660935a-b2cb-453e-8c5f-f43887b254f3.jpeg",
+    "region": "Zlínský deník"
   },
   "skolstvi": {
-    "titulek": "Vím, kde jsou těla tří českých studentů, co zmizeli v Albánii, říká spisovatel",
-    "odkaz": "https://www.denik.cz/historie/zmizeni-ceskych-studentu-v-albanii-josef-habas-urban/?utm_source=rss&utm_medium=feed-vse&utm_campaign=pardubicky.denik.cz&utm_content=historie",
-    "obrazek": "https://pardubicky.denik.cz/images/api/image/1366x768/caa/caaedbe6-30ac-4cf6-aebd-a6121c702078.jpeg",
-    "region": "Pardubický deník"
-  },
-  "investice": {
-    "titulek": "Vodárny Kladno - Mělník zdraží vodu, důvodem jsou investice do kapacity zdrojů",
-    "odkaz": "https://kladensky.denik.cz/zpravy-region/vodarny-kladno-melnik-zdrazi-vodu-duvodem-jsou-investice-do-kapacity-zdroju/?utm_source=rss&utm_medium=feed-vse&utm_campaign=kladensky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://kladensky.denik.cz/images/api/image/1366x768/fa2/fa260d32-644a-4502-a598-7a810995b3e4.jpeg",
-    "region": "Kladenský deník"
+    "titulek": "Zlínská univerzita připravila Den dobročinnosti, paraatletce dala vrhací židli",
+    "odkaz": "https://zlinsky.denik.cz/zpravy-region/zlin-univerzita-tomase-bati-den-dobrocinnosti-paraatletka-anna-marcanikova-dar-vrhaci-zidle/?utm_source=rss&utm_medium=feed-vse&utm_campaign=zlinsky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://zlinsky.denik.cz/images/api/image/1366x768/bc7/bc72c462-bca6-4407-8655-73ae55f774f1.jpeg",
+    "region": "Zlínský deník"
   }
 };
