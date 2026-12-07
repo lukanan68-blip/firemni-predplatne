@@ -1,41 +1,41 @@
 // Denní titulky k tématům -- generuje .github/scripts/refresh-temata.js.
 // Přepisuje se každý den celý, neupravovat ručně (změny by se ztratily).
-// Vygenerováno: 2026-12-06T14:19:29.492Z
+// Vygenerováno: 2026-12-07T16:53:31.644Z
 window.TEMATA_LIVE = {
   "doprava": {
-    "titulek": "Historické vozy plné čertů i andělů. Z Brna vyjel parní mikulášský vlak",
-    "odkaz": "https://brnensky.denik.cz/zpravy-region/historicke-vozy-plne-certu-i-andelu-z-brna-vyjel-parni-mikulassky-vlak/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/d56/d5690ca0-14e8-4116-a132-54ed370730ec.jpeg",
-    "region": "Brněnský deník"
-  },
-  "investice": {
-    "titulek": "Jihlava chce v roce 2027 investovat 678 milionů. Rozpočet počítá se schodkem",
-    "odkaz": "https://jihlavsky.denik.cz/zpravy-region/jihlava-chce-v-roce-2027-investovat-678-milionu-rozpocet-pocita-se-schodkem/?utm_source=rss&utm_medium=feed-vse&utm_campaign=jihlavsky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://jihlavsky.denik.cz/images/api/image/1366x768/2e3/2e3c58ea-dd23-49fa-9deb-1023da6870df.jpeg",
-    "region": "Jihlavský deník"
-  },
-  "bezpecnost": {
-    "titulek": "Ráno odešla do školy, ale nedorazila tam. Dívku z Brna hledá policie",
-    "odkaz": "https://brnensky.denik.cz/krimi/odesla-do-skoly-ale-nedorazila-tam-divku-z-brna-hleda-policie/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=krimi",
-    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/a09/a09a0a4b-dbcc-4316-8859-16f900d490fc.jpeg",
+    "titulek": "Omezení v opraveném brněnském Pisáreckém tunelu: nejasný konec snížené rychlosti",
+    "odkaz": "https://brnensky.denik.cz/zpravy-region/brno-pisarecky-tunel-omezeni-rychlost-termin-konec-nejasny-spor/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/d8d/d8ddba27-175a-42a6-893f-6276c0f5e217.jpeg",
     "region": "Brněnský deník"
   },
   "vystavba": {
-    "titulek": "Na stavbách chybí lidi. Robot nahradí pět zedníků, říká Kamil Jeřábek",
-    "odkaz": "https://www.denik.cz/ekonomika/na-stavbach-chybi-lidi-robot-nahradi-pet-zedniku-rika-kamil-jerabek/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=ekonomika",
-    "obrazek": "https://www.denik.cz/images/api/image/1366x768/92a/92a3df70-d6e8-4d88-9878-8f0a54891b4e.jpeg",
+    "titulek": "Vary přidělovaly první byty. V první vlně neprošla sítem většina uchazečů",
+    "odkaz": "https://karlovarsky.denik.cz/zpravy-region/karlovy-vary-byty-prvni-vlna-uchazeci/?utm_source=rss&utm_medium=feed-vse&utm_campaign=karlovarsky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://karlovarsky.denik.cz/images/api/image/1366x768/c6a/c6a5d319-71ca-4ac5-abd7-4f10fe5ab570.jpeg",
+    "region": "Karlovarský deník"
+  },
+  "bezpecnost": {
+    "titulek": "Vybržďování jako trestný čin. Pirátům silnic bude hrozit vězení i zabavení auta",
+    "odkaz": "https://www.denik.cz/doprava/cesko-vybrzdovani-bude-trestny-cin-rodicum-bude-hrozit-vezeni/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=doprava",
+    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/588/588e3229-d17e-4592-a4fc-a7de69eefd44.jpeg",
+    "region": "Brněnský deník"
+  },
+  "investice": {
+    "titulek": "Ruská firma chce měnit holuby v biodrony. Opatří je mozkovými implantáty",
+    "odkaz": "https://www.denik.cz/evropa/rusko-chce-vyuzivat-holzby-jako-drony/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=evropa",
+    "obrazek": "https://www.denik.cz/images/api/image/1366x768/f4e/f4e466bd-5d20-43cf-ae8c-6d330be1a486.jpeg",
     "region": "celostátní"
   },
   "verejne": {
-    "titulek": "Kraje mohou přijít o peníze za odběr podzemní vody. Pardubický kraj se brání",
-    "odkaz": "https://pardubicky.denik.cz/zpravy-region/kraje-mohou-prijit-o-penize-za-odber-podzemni-vody-pardubicky-kraj-se-brani/?utm_source=rss&utm_medium=feed-vse&utm_campaign=pardubicky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://pardubicky.denik.cz/images/api/image/1366x768/57f/57fe2ebe-35f3-4c29-9257-baf5801ed7e4.jpeg",
-    "region": "Pardubický deník"
+    "titulek": "Vrah mezi námi? V Koněšíně odebírala policie DNA, nevynechala ani starostku",
+    "odkaz": "https://trebicsky.denik.cz/krimi/vrazda-v-konesine-policie-plosne-odebirala-dna/?utm_source=rss&utm_medium=feed-vse&utm_campaign=zlinsky.denik.cz&utm_content=krimi",
+    "obrazek": "https://zlinsky.denik.cz/images/api/image/1366x768/1ac/1ac5b5d8-a7ae-4326-aa9a-026f112b3825.jpeg",
+    "region": "Zlínský deník"
   },
   "skolstvi": {
-    "titulek": "Automat na obědy vypadá dobře, ale nevydává. Projekt na školách se odkládá",
-    "odkaz": "https://hradecky.denik.cz/zpravy-region/automat-nevydane-obedy-zakladni-skoly-projekt-se-odklada/?utm_source=rss&utm_medium=feed-vse&utm_campaign=hradecky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://hradecky.denik.cz/images/api/image/1366x768/e02/e027e3d8-7f26-47bf-ab27-282e94a80a7c.jpeg",
-    "region": "Hradecký deník"
+    "titulek": "Výstava „Krevních obrazů“ na plzeňské škole podporuje dárcovství krve",
+    "odkaz": "https://plzensky.denik.cz/zpravy-region/vystava-krevnich-obrazu-na-plzenske-skole-podporuje-darcovstvi-krve/?utm_source=rss&utm_medium=feed-vse&utm_campaign=plzensky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://plzensky.denik.cz/images/api/image/1366x768/ae5/ae5bb46b-fc19-4e6a-800c-e7d1bf6c7e80.jpeg",
+    "region": "Plzeňský deník"
   }
 };
