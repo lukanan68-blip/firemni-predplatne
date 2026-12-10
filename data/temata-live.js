@@ -1,41 +1,41 @@
 // Denní titulky k tématům -- generuje .github/scripts/refresh-temata.js.
 // Přepisuje se každý den celý, neupravovat ručně (změny by se ztratily).
-// Vygenerováno: 2026-12-09T18:50:48.860Z
+// Vygenerováno: 2026-12-10T20:46:18.451Z
 window.TEMATA_LIVE = {
   "doprava": {
-    "titulek": "Zpožděné otevření Pisáreckého tunelu chce vedení města zaplatit. Žádá 350 tisíc",
-    "odkaz": "https://brnensky.denik.cz/zpravy-region/pisarecky-tunel-zpozdene-otevreni-chce-mesto-po-silnicarich-zaplatit-zada-tri-sta-padesat-tisic-korun/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/aec/aecbda7e-3607-42e2-bd79-8fcdd3a4545c.jpeg",
+    "titulek": "Neprůjezdná silnice v Brně, nejezdily šaliny. Střet tří aut komplikoval dopravu",
+    "odkaz": "https://brnensky.denik.cz/nehody/brno-uzavirka-gajdosova-taborska-nehoda-auta-saliny-doprava/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=nehody",
+    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/ab2/ab2e2ee4-a2ff-4f0c-8df6-62e8deb5a983.jpeg",
     "region": "Brněnský deník"
   },
-  "verejne": {
-    "titulek": "Vrah mezi námi? V Koněšíně odebírala policie DNA, nevynechala ani starostku",
-    "odkaz": "https://trebicsky.denik.cz/krimi/vrazda-v-konesine-policie-plosne-odebirala-dna/?utm_source=rss&utm_medium=feed-vse&utm_campaign=melnicky.denik.cz&utm_content=krimi",
-    "obrazek": "https://melnicky.denik.cz/images/api/image/1366x768/1ac/1ac5b5d8-a7ae-4326-aa9a-026f112b3825.jpeg",
-    "region": "Mělnický deník"
+  "investice": {
+    "titulek": "Škoda Group převzala část francouzské firmy, získala tým zkušených inženýrů",
+    "odkaz": "https://plzensky.denik.cz/podnikani/skoda-group-bluebus-francie-prevzeti-know-how-vyvoj-vyzkum-elektrobusy/?utm_source=rss&utm_medium=feed-vse&utm_campaign=plzensky.denik.cz&utm_content=podnikani",
+    "obrazek": "https://plzensky.denik.cz/images/api/image/1366x768/f81/f812cdd0-7c4b-47b1-be5b-92eeac08bd32.jpeg",
+    "region": "Plzeňský deník"
   },
   "skolstvi": {
-    "titulek": "Ze školy v Bosonohách zmizelo 30 tisíc: Tito muži teď mohou policii pomoci",
-    "odkaz": "https://brnensky.denik.cz/krimi/skola-kradez-bosonohy-svedci-dva-muzi-pomoc-policie-patrani-158-svedci/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=krimi",
-    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/a4f/a4f701f5-ba37-4280-95cf-6e300c4b5321.jpeg",
-    "region": "Brněnský deník"
-  },
-  "vystavba": {
     "titulek": "V bývalých kasárnách už chystají stavbu nové školy. Místo nabídne 540 žákům",
     "odkaz": "https://pardubicky.denik.cz/zpravy-region/v-byvalych-kasarnach-uz-chystaji-stavbu-nove-skoly-misto-nabidne-540-zakum/?utm_source=rss&utm_medium=feed-vse&utm_campaign=pardubicky.denik.cz&utm_content=zpravy-region",
     "obrazek": "https://pardubicky.denik.cz/images/api/image/1366x768/2d7/2d718871-6261-43c0-b278-d783ac58e2ca.jpeg",
     "region": "Pardubický deník"
   },
-  "bezpecnost": {
-    "titulek": "Devět zubrů se topilo v bažině. Poláci rozjeli obří záchrannou akci pomocí lan",
-    "odkaz": "https://www.denik.cz/evropa/polsko-zachrana-zubru-z-baziny-video/?utm_source=rss&utm_medium=feed-vse&utm_campaign=pardubicky.denik.cz&utm_content=evropa",
-    "obrazek": "https://pardubicky.denik.cz/images/api/image/1366x768/734/73413945-ac52-472d-8081-43831091e527.jpeg",
-    "region": "Pardubický deník"
+  "vystavba": {
+    "titulek": "Kritizovaný parkovací dům v Brně už má čtyři patra. Vzniknou tam byty i obchody",
+    "odkaz": "https://brnensky.denik.cz/zpravy-region/brno-parkovaci-dum-skorepka-parkovani-byty-stavba/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/8ce/8ce576f1-7cbb-4848-828c-c1b500643c9a.jpeg",
+    "region": "Brněnský deník"
   },
-  "investice": {
-    "titulek": "Pobočka VZP v Neratovicích končí. Klienti budou muset jezdit do okolních měst",
-    "odkaz": "https://melnicky.denik.cz/zpravy-region/neratovice-vseobecna-zdravotni-pojistovna-pobocka-uzavreni/?utm_source=rss&utm_medium=feed-vse&utm_campaign=melnicky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://melnicky.denik.cz/images/api/image/1366x768/6e2/6e297f55-1138-414a-96ab-b8234717cf98.jpeg",
-    "region": "Mělnický deník"
+  "verejne": {
+    "titulek": "Rušení porodnic musí podle předsedy Asociace krajů ČR Holiše předcházet diskuse",
+    "odkaz": "https://zlinsky.denik.cz/zpravy-region/ruseni-porodnic-musi-podle-predsedy-asociace-kraju-cr-radim-holis-predchazet-diskuse/?utm_source=rss&utm_medium=feed-vse&utm_campaign=zlinsky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://zlinsky.denik.cz/images/api/image/1366x768/823/82311292-29e8-458b-805a-8376c3c312c3.jpeg",
+    "region": "Zlínský deník"
+  },
+  "bezpecnost": {
+    "titulek": "Sníh a namrzající silnice potrápily kraj. Hasiči vyjížděli k 62 událostem",
+    "odkaz": "https://pardubicky.denik.cz/zpravy-region/snih-a-namrzajici-silnice-potrapily-kraj-hasici-vyjizdeli-k-62-udalostem/?utm_source=rss&utm_medium=feed-vse&utm_campaign=pardubicky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://pardubicky.denik.cz/images/api/image/1366x768/40e/40e4c454-e984-49cb-bc7b-0361b89006d4.jpeg",
+    "region": "Pardubický deník"
   }
 };
