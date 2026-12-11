@@ -1,11 +1,17 @@
 // Denní titulky k tématům -- generuje .github/scripts/refresh-temata.js.
 // Přepisuje se každý den celý, neupravovat ručně (změny by se ztratily).
-// Vygenerováno: 2026-12-10T20:46:18.451Z
+// Vygenerováno: 2026-12-11T21:53:17.177Z
 window.TEMATA_LIVE = {
   "doprava": {
-    "titulek": "Neprůjezdná silnice v Brně, nejezdily šaliny. Střet tří aut komplikoval dopravu",
-    "odkaz": "https://brnensky.denik.cz/nehody/brno-uzavirka-gajdosova-taborska-nehoda-auta-saliny-doprava/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=nehody",
-    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/ab2/ab2e2ee4-a2ff-4f0c-8df6-62e8deb5a983.jpeg",
+    "titulek": "Vlakem z Brněnska přímo do Prahy. V Kuřimi posílí přímé spojení s hlavním městem",
+    "odkaz": "https://brnensky.denik.cz/zpravy-region/rychlik-r9-linka-kurim-tisnov-brno-brnensko-zmena-regiojet-ceske-drahy-dopravce-ministerstvo-dopravy/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/4f8/4f8a9f5d-1113-41b0-bd01-4d37f42766b5.jpeg",
+    "region": "Brněnský deník"
+  },
+  "bezpecnost": {
+    "titulek": "Útok hackerů na vnitro: Kdy si lidé opět vyřídí doklady, proč se nebát o data",
+    "odkaz": "https://www.denik.cz/cesko/utok-hackeru-ministerstvo-vnitra-kdy-pujdou-weby-obcanka-ridicak/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=cesko",
+    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/a8a/a8a63860-e2cf-4894-ab0d-d91f3cde701b.jpeg",
     "region": "Brněnský deník"
   },
   "investice": {
@@ -15,27 +21,21 @@ window.TEMATA_LIVE = {
     "region": "Plzeňský deník"
   },
   "skolstvi": {
-    "titulek": "V bývalých kasárnách už chystají stavbu nové školy. Místo nabídne 540 žákům",
-    "odkaz": "https://pardubicky.denik.cz/zpravy-region/v-byvalych-kasarnach-uz-chystaji-stavbu-nove-skoly-misto-nabidne-540-zakum/?utm_source=rss&utm_medium=feed-vse&utm_campaign=pardubicky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://pardubicky.denik.cz/images/api/image/1366x768/2d7/2d718871-6261-43c0-b278-d783ac58e2ca.jpeg",
-    "region": "Pardubický deník"
+    "titulek": "Starou školku v Nosislavi nahradila moderní budova v klidném prostředí",
+    "odkaz": "https://www.denik.cz/evropa/nosislav-materska-skola-evropska-unie-dotace-mmr/?utm_source=rss&utm_medium=feed-vse&utm_campaign=znojemsky.denik.cz&utm_content=evropa",
+    "obrazek": "https://znojemsky.denik.cz/images/api/image/1366x768/26e/26e52825-07bf-4357-b8d7-a569a9153cf5.jpeg",
+    "region": "Znojemský deník"
   },
   "vystavba": {
-    "titulek": "Kritizovaný parkovací dům v Brně už má čtyři patra. Vzniknou tam byty i obchody",
-    "odkaz": "https://brnensky.denik.cz/zpravy-region/brno-parkovaci-dum-skorepka-parkovani-byty-stavba/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/8ce/8ce576f1-7cbb-4848-828c-c1b500643c9a.jpeg",
-    "region": "Brněnský deník"
+    "titulek": "Jakou cenu má váš byt či dům? Banka nabízí novou kalkulačku zdarma",
+    "odkaz": "https://www.denik.cz/ekonomika/jakou-cenu-ma-vas-byt-ci-dum-banka-csob-nabizi-novou-kalkulacku-zdarma/?utm_source=rss&utm_medium=feed-vse&utm_campaign=trebicsky.denik.cz&utm_content=ekonomika",
+    "obrazek": "https://trebicsky.denik.cz/images/api/image/1366x768/718/718d42d3-bb66-48ab-988e-e6b68123a70c.jpeg",
+    "region": "Třebíčský deník"
   },
   "verejne": {
-    "titulek": "Rušení porodnic musí podle předsedy Asociace krajů ČR Holiše předcházet diskuse",
-    "odkaz": "https://zlinsky.denik.cz/zpravy-region/ruseni-porodnic-musi-podle-predsedy-asociace-kraju-cr-radim-holis-predchazet-diskuse/?utm_source=rss&utm_medium=feed-vse&utm_campaign=zlinsky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://zlinsky.denik.cz/images/api/image/1366x768/823/82311292-29e8-458b-805a-8376c3c312c3.jpeg",
-    "region": "Zlínský deník"
-  },
-  "bezpecnost": {
-    "titulek": "Sníh a namrzající silnice potrápily kraj. Hasiči vyjížděli k 62 událostem",
-    "odkaz": "https://pardubicky.denik.cz/zpravy-region/snih-a-namrzajici-silnice-potrapily-kraj-hasici-vyjizdeli-k-62-udalostem/?utm_source=rss&utm_medium=feed-vse&utm_campaign=pardubicky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://pardubicky.denik.cz/images/api/image/1366x768/40e/40e4c454-e984-49cb-bc7b-0361b89006d4.jpeg",
-    "region": "Pardubický deník"
+    "titulek": "Velká banka plánuje odstávku systémů. Nepůjdou ani platby online",
+    "odkaz": "https://www.denik.cz/cesko/banka-csob-odstavka-internetove-bankovnictvi/?utm_source=rss&utm_medium=feed-vse&utm_campaign=opavsky.denik.cz&utm_content=cesko",
+    "obrazek": "https://opavsky.denik.cz/images/api/image/1366x768/17c/17cde5bb-c6f7-4a23-be80-611182471cb4.jpeg",
+    "region": "Opavský deník"
   }
 };
