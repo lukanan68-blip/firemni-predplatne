@@ -1,6 +1,6 @@
 // Denní titulky k tématům -- generuje .github/scripts/refresh-temata.js.
 // Přepisuje se každý den celý, neupravovat ručně (změny by se ztratily).
-// Vygenerováno: 2026-12-12T20:37:57.969Z
+// Vygenerováno: 2026-12-13T19:51:13.953Z
 window.TEMATA_LIVE = {
   "doprava": {
     "titulek": "Hlavní tepna k novému nádraží: zatím bez šaliny, jižní část napadly Děti Země",
@@ -9,33 +9,33 @@ window.TEMATA_LIVE = {
     "region": "Brněnský deník"
   },
   "investice": {
-    "titulek": "Škoda Group převzala část francouzské firmy, získala tým zkušených inženýrů",
-    "odkaz": "https://plzensky.denik.cz/podnikani/skoda-group-bluebus-francie-prevzeti-know-how-vyvoj-vyzkum-elektrobusy/?utm_source=rss&utm_medium=feed-vse&utm_campaign=plzensky.denik.cz&utm_content=podnikani",
-    "obrazek": "https://plzensky.denik.cz/images/api/image/1366x768/f81/f812cdd0-7c4b-47b1-be5b-92eeac08bd32.jpeg",
-    "region": "Plzeňský deník"
-  },
-  "vystavba": {
-    "titulek": "Kritizovaný parkovací dům v Brně už má čtyři patra. Vzniknou tam byty i obchody",
-    "odkaz": "https://brnensky.denik.cz/zpravy-region/brno-parkovaci-dum-skorepka-parkovani-byty-stavba/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/8ce/8ce576f1-7cbb-4848-828c-c1b500643c9a.jpeg",
+    "titulek": "Šalina jako hotel. Opilý muž v Brně odmítal vystoupit, skončil v poutech",
+    "odkaz": "https://brnensky.denik.cz/krimi/salina-jako-hotel-opily-muz-v-brne-odmital-vystoupit-skoncil-v-poutech/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=krimi",
+    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/4ce/4ce7cecf-4321-4a95-9bd0-83f07762d188.jpeg",
     "region": "Brněnský deník"
   },
-  "verejne": {
-    "titulek": "Velká banka plánuje odstávku systémů. Nepůjdou ani platby online",
-    "odkaz": "https://www.denik.cz/cesko/banka-csob-odstavka-internetove-bankovnictvi/?utm_source=rss&utm_medium=feed-vse&utm_campaign=hradecky.denik.cz&utm_content=cesko",
-    "obrazek": "https://hradecky.denik.cz/images/api/image/1366x768/17c/17cde5bb-c6f7-4a23-be80-611182471cb4.jpeg",
-    "region": "Hradecký deník"
+  "skolstvi": {
+    "titulek": "Studenti z kladenské zdrávky zpestřili seniorům ve Smečně adventní čas",
+    "odkaz": "https://kladensky.denik.cz/zpravy-region/studenti-kladenska-stredni-zdravotnicka-skola-advent-setkani-domov-pod-lipami-smecno/?utm_source=rss&utm_medium=feed-vse&utm_campaign=kladensky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://kladensky.denik.cz/images/api/image/1366x768/95a/95a12d82-6096-4a9f-942a-c4e9bc0b06f7.jpeg",
+    "region": "Kladenský deník"
   },
   "bezpecnost": {
-    "titulek": "Policie mezi zákazníky v brněnské Olympii: popsala, kde je hlavní riziko krádeží",
-    "odkaz": "https://brnensky.denik.cz/zpravy-region/policie-olympie-brno-kde-je-hlavni-riziko-kradezi/?utm_source=rss&utm_medium=feed-vse&utm_campaign=vyskovsky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://vyskovsky.denik.cz/images/api/image/1366x768/6c0/6c0eb513-98f3-4b4e-bb03-26aba2126b9f.jpeg",
-    "region": "Vyškovský deník"
+    "titulek": "Útoky na synagogy i supermarkety. Evropa odhaluje rozsah tajné íránské kampaně",
+    "odkaz": "https://www.denik.cz/evropa/utoky-na-synagogy-i-supermarkety-evropa-odhaluje-rozsah-tajne-iranske-kampane/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=evropa",
+    "obrazek": "https://www.denik.cz/images/api/image/1366x768/14d/14d0a3d9-14e1-4a53-8910-e5eba20edacb.jpeg",
+    "region": "celostátní"
   },
-  "skolstvi": {
-    "titulek": "Filip může být vynikající hitmaker, olomoucká fakulta gratuluje vítězi SuperStar",
-    "odkaz": "https://olomoucky.denik.cz/zpravy-region/superstar-2026-vitez-filip-kaleta-univerzita-palackeho-olomouc/?utm_source=rss&utm_medium=feed-vse&utm_campaign=olomoucky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://olomoucky.denik.cz/images/api/image/1366x768/062/062dab69-9c1d-4b9a-aada-e588c00abc8a.jpeg",
-    "region": "Olomoucký deník"
+  "vystavba": {
+    "titulek": "Jakou cenu má váš byt či dům? Banka nabízí novou kalkulačku zdarma",
+    "odkaz": "https://www.denik.cz/ekonomika/jakou-cenu-ma-vas-byt-ci-dum-banka-csob-nabizi-novou-kalkulacku-zdarma/?utm_source=rss&utm_medium=feed-vse&utm_campaign=liberecky.denik.cz&utm_content=ekonomika",
+    "obrazek": "https://liberecky.denik.cz/images/api/image/1366x768/718/718d42d3-bb66-48ab-988e-e6b68123a70c.jpeg",
+    "region": "Liberecký deník"
+  },
+  "verejne": {
+    "titulek": "Jihlavská MHD mění jízdní řády. Trolejbusy E a H zajedou k městskému nádraží",
+    "odkaz": "https://jihlavsky.denik.cz/zpravy-region/jihlavska-mhd-meni-jizdni-rady-trolejbusy-e-a-h-zajedou-k-mestskemu-nadrazi/?utm_source=rss&utm_medium=feed-vse&utm_campaign=jihlavsky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://jihlavsky.denik.cz/images/api/image/1366x768/79e/79e5b962-006c-4311-833e-c0aa8fc5cbd5.jpeg",
+    "region": "Jihlavský deník"
   }
 };
