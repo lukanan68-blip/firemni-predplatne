@@ -1,41 +1,41 @@
 // Denní titulky k tématům -- generuje .github/scripts/refresh-temata.js.
 // Přepisuje se každý den celý, neupravovat ručně (změny by se ztratily).
-// Vygenerováno: 2026-12-16T01:03:17.418Z
+// Vygenerováno: 2026-12-16T15:55:41.404Z
 window.TEMATA_LIVE = {
   "doprava": {
-    "titulek": "Pokrok u chybějící dálnice z Brna na Vídeň: na deseti kilometrech bude 23 mostů",
-    "odkaz": "https://brnensky.denik.cz/zpravy-region/brno-viden-dalnice-d52-stavba-rsd-nove-mlyny-mikulov/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/c11/c11a30de-1aeb-4998-900b-0a13d25e0b50.jpeg",
+    "titulek": "Do Sanatoria Pálava autem nebo s procházkou. Autobusová zastávka zatím chybí",
+    "odkaz": "https://brnensky.denik.cz/zpravy-region/pasohlavky-sanatorium-palava-autobus-nova-zastavka-cestujici/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/18d/18d8a7d5-9634-4907-bb58-94a2b8b83a0c.jpeg",
     "region": "Brněnský deník"
   },
-  "skolstvi": {
-    "titulek": "Ocení sledovaného učitele angličtiny. Dělám to blbuvzdorně, říká brněnský Broňa",
-    "odkaz": "https://brnensky.denik.cz/zpravy-region/jihomoravsky-kraj-cena-ucitel-anglictina-bronislav-sobotka/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/df7/df7ba27a-27e0-4224-84ef-dc330c707594.jpeg",
+  "verejne": {
+    "titulek": "Rozpočet Brna 2027: 4,5 miliardy v mínusu, největší investice jde do kultury",
+    "odkaz": "https://brnensky.denik.cz/zpravy-region/rozpocet-brna-2027-45-miliardy-v-minusu-nejvetsi-investice-jde-do-kultury/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/7a5/7a56bc86-4be9-4a46-973d-4d58e0936829.jpeg",
     "region": "Brněnský deník"
   },
   "bezpecnost": {
-    "titulek": "Experti: Česko není připravené na krize. Kybernetický útok by měl být budíček",
-    "odkaz": "https://www.denik.cz/cesko/experti-cesko-neni-pripravene-na-krize-kyberneticky-utok-na-vnitro-by-mel-byt-budicek/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=cesko",
-    "obrazek": "https://www.denik.cz/images/api/image/1366x768/651/651bd232-7592-476a-8345-c9b530436535.jpeg",
+    "titulek": "O krok blíže k vyšším trestům. Sněmovna schválila novelu o týrání zvířat",
+    "odkaz": "https://www.denik.cz/cesko/o-krok-blize-k-vyssim-trestum-snemovna-schvalila-novelu-o-tyrani-zvirat/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=cesko",
+    "obrazek": "https://www.denik.cz/images/api/image/1366x768/af9/af9aed62-f8d4-4043-93aa-b0a4e7487514.jpeg",
     "region": "celostátní"
   },
-  "verejne": {
-    "titulek": "Největší výzva je výstavba městských bytů, říká nový starosta Brna-středu",
-    "odkaz": "https://brnensky.denik.cz/zpravy-region/brno-stred-novy-starosta-filip-chvatal-byty-skola-doprava-rozhovor/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/df6/df688223-fa06-4d58-a10d-bbc165505f3b.jpeg",
-    "region": "Brněnský deník"
+  "skolstvi": {
+    "titulek": "Prodavač nebo pokrývač. Školy na jihu Moravy marně hledají zájemce o část oborů",
+    "odkaz": "https://brnensky.denik.cz/zpravy-region/prijimacky-s-denikem-obory-o-ktere-je-maly-zajem-koho-potrebuji-zamestnavatele-jizni-morava/?utm_source=rss&utm_medium=feed-vse&utm_campaign=znojemsky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://znojemsky.denik.cz/images/api/image/1366x768/0d6/0d6c8836-bbf0-439e-b8bf-467a945b3cf5.jpeg",
+    "region": "Znojemský deník"
   },
   "vystavba": {
-    "titulek": "V Jihlavě začala stavba nové čtvrti. V Handlových Dvorech má žít 950 lidí",
-    "odkaz": "https://jihlavsky.denik.cz/zpravy-region/handlovy-dvory-jihlava-vystavba-bydleni-byty-spitalske-predmesti/?utm_source=rss&utm_medium=feed-vse&utm_campaign=jihlavsky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://jihlavsky.denik.cz/images/api/image/1366x768/21c/21c078bf-344b-4d2e-acaf-9dedcfd19f8b.jpeg",
-    "region": "Jihlavský deník"
+    "titulek": "Luhačovičtí v premiéře vybrali stavbu lanové balanční stezky za čtvrt milionu",
+    "odkaz": "https://zlinsky.denik.cz/zpravy-region/luhacovice-obyvatele-participativni-rozpocet-vybrali-stavbu-lanove-balancni-stezky-za-ctvrt-milionu/?utm_source=rss&utm_medium=feed-vse&utm_campaign=zlinsky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://zlinsky.denik.cz/images/api/image/1366x768/743/74398ec8-1127-4e08-a8a7-d2abbd1ff663.jpeg",
+    "region": "Zlínský deník"
   },
   "investice": {
-    "titulek": "Baťa ruší některé prodejny v Česku. Tlak z Asie dopadá i na další, hlásí experti",
-    "odkaz": "https://www.denik.cz/ekonomika/bata-rusi-nektere-prodejny-v-cesku-tlak-z-asie-dopada-i-na-dalsi-hlasi-experti/?utm_source=rss&utm_medium=feed-vse&utm_campaign=pardubicky.denik.cz&utm_content=ekonomika",
-    "obrazek": "https://pardubicky.denik.cz/images/api/image/1366x768/9f2/9f21238b-9deb-4591-9d3b-4b4b46959de9.jpeg",
-    "region": "Pardubický deník"
+    "titulek": "Mrtví hlodavci, plísně a špína: Inspekce zavřela prodejnu ve vesnici u Neratovic",
+    "odkaz": "https://melnicky.denik.cz/zpravy-region/potraviny-pranyr-inspekce-kontrola-hlodavci-tisice/?utm_source=rss&utm_medium=feed-vse&utm_campaign=melnicky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://melnicky.denik.cz/images/api/image/1366x768/2eb/2eb425a5-80a2-49d2-b99e-e4005925681c.jpeg",
+    "region": "Mělnický deník"
   }
 };
