@@ -1,6 +1,6 @@
 // Denní titulky k tématům -- generuje .github/scripts/refresh-temata.js.
 // Přepisuje se každý den celý, neupravovat ručně (změny by se ztratily).
-// Vygenerováno: 2026-12-19T10:40:12.700Z
+// Vygenerováno: 2026-12-20T10:44:09.262Z
 window.TEMATA_LIVE = {
   "doprava": {
     "titulek": "Hořící kamion na parkovišti u Rohlenky. Plameny zasáhly celou kabinu",
@@ -8,23 +8,23 @@ window.TEMATA_LIVE = {
     "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/eff/eff2922a-69be-405e-860f-27e25d91b651.jpeg",
     "region": "Brněnský deník"
   },
-  "verejne": {
-    "titulek": "Pád vánočního stromku na obecní úřad: Po nehodě do Hodějic vyjížděli hasiči",
-    "odkaz": "https://vyskovsky.denik.cz/nehody/dopravni-nehoda-dnes-hodejice-vanocni-stromek-pad-nasledky-hasici-havarie-ctvrtek-aktualne/?utm_source=rss&utm_medium=feed-vse&utm_campaign=vyskovsky.denik.cz&utm_content=nehody",
-    "obrazek": "https://vyskovsky.denik.cz/images/api/image/1366x768/73f/73f966f4-fe2f-4bb3-aeed-27b845bdefa9.jpeg",
-    "region": "Vyškovský deník"
-  },
-  "bezpecnost": {
-    "titulek": "Zachránili tonoucí dívku v biotopu. Policisté z Brna získali ocenění Čin roku",
-    "odkaz": "https://brnensky.denik.cz/zpravy-region/brno-nova-radnice-oceneni-policie-zachrana-tonouci-cin/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/d44/d44635ac-4b4e-4ea8-a89a-2fbb9d7a8548.jpeg",
-    "region": "Brněnský deník"
+  "skolstvi": {
+    "titulek": "Plzeňský kraj založí inovační centrum. Propojí firmy, vědce i školy",
+    "odkaz": "https://plzensky.denik.cz/zpravy-region/plzensky-kraj-zalozi-inovacni-centrum-propoji-firmy-vedce-i-skoly/?utm_source=rss&utm_medium=feed-vse&utm_campaign=plzensky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://plzensky.denik.cz/images/api/image/1366x768/c22/c2284c54-934d-4055-a282-87330f9183ec.jpeg",
+    "region": "Plzeňský deník"
   },
   "investice": {
-    "titulek": "Pekařů je málo, firmy se o ně perou. Zájem o některá řemesla u školáků pokulhává",
-    "odkaz": "https://kutnohorsky.denik.cz/zpravy-region/pekaru-je-malo-firmy-se-o-ne-perou-zajem-o-nektera-remesla-u-skolaku-pokulhava/?utm_source=rss&utm_medium=feed-vse&utm_campaign=kladensky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://kladensky.denik.cz/images/api/image/1366x768/f7e/f7e74038-12db-43e5-9ee8-f362c883462c.jpeg",
-    "region": "Kladenský deník"
+    "titulek": "Téměř 2000 nových bytů v Brně. Investor chce lákat do nové čtvrti už při stavbě",
+    "odkaz": "https://brnensky.denik.cz/zpravy-region/brno-nova-ctvrt-trnita-byty-bloq-zivot-lide-vztah/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/de9/de9a0f68-5358-4d06-bfeb-bc336ee6fb2e.jpeg",
+    "region": "Brněnský deník"
+  },
+  "bezpecnost": {
+    "titulek": "Další útok na Krymský most. Ukrajina nasadila přes 200 dronů a raket",
+    "odkaz": "https://www.denik.cz/evropa/ukrajina-opet-zautocila-na-krymsky-most-doprava-je-zastavena/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=evropa",
+    "obrazek": "https://www.denik.cz/images/api/image/1366x768/476/4768e56d-8608-4f4c-9937-8136b2199c1e.jpeg",
+    "region": "celostátní"
   },
   "vystavba": {
     "titulek": "Liberec chystá změnu. Papírák nabídne městské byty i pěší zónu bez aut",
@@ -32,10 +32,10 @@ window.TEMATA_LIVE = {
     "obrazek": "https://liberecky.denik.cz/images/api/image/1366x768/56d/56d6c6b7-c54c-4b95-8d37-66895a3fd4a5.jpeg",
     "region": "Liberecký deník"
   },
-  "skolstvi": {
-    "titulek": "Tři roky od střelby. Památku obětí je možné uctít před Filozofickou fakultou UHK",
-    "odkaz": "https://hradecky.denik.cz/zpravy-region/strelba-filozoficka-fakulta-tri-roky-pietni-misto-filozoficka-fakulta-uhk/?utm_source=rss&utm_medium=feed-vse&utm_campaign=hradecky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://hradecky.denik.cz/images/api/image/1366x768/be5/be56d62b-af9e-4468-8fec-ade2258495f1.jpeg",
+  "verejne": {
+    "titulek": "Nápis proti starostovi obce na Hradecku se nově objevil na domě u základní školy",
+    "odkaz": "https://hradecky.denik.cz/krimi/napisy-starosta-stracov-zakladni-skola-hradec-vandalismus/?utm_source=rss&utm_medium=feed-vse&utm_campaign=hradecky.denik.cz&utm_content=krimi",
+    "obrazek": "https://hradecky.denik.cz/images/api/image/1366x768/88a/88a7dce0-f7c0-4bb5-aa3d-c8a14f2767d7.jpeg",
     "region": "Hradecký deník"
   }
 };
