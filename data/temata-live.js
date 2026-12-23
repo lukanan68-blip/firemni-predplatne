@@ -1,41 +1,41 @@
 // Denní titulky k tématům -- generuje .github/scripts/refresh-temata.js.
 // Přepisuje se každý den celý, neupravovat ručně (změny by se ztratily).
-// Vygenerováno: 2026-12-22T12:35:23.552Z
+// Vygenerováno: 2026-12-23T12:11:27.314Z
 window.TEMATA_LIVE = {
   "doprava": {
-    "titulek": "Zádrhel u nákupu nových vlaků pro jižní Moravu? Jsou obavy, že zůstanou v depu",
-    "odkaz": "https://brnensky.denik.cz/zpravy-region/brno-jihomoravsky-kraj-nove-bateriove-vlaky-vlarska-draha-modernizace-zeleznice/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/bb9/bb95ab36-b36a-4512-bcdc-66c8bad37a9d.jpeg",
-    "region": "Brněnský deník"
-  },
-  "skolstvi": {
-    "titulek": "Kreativní učitel roku je z Olomoucka. Školáci převálcovali konkurenci z celé ČR",
-    "odkaz": "https://olomoucky.denik.cz/zpravy-region/kreativni-ucitel-roku-zs-namest-na-hane-daniel-ctvrtlik/?utm_source=rss&utm_medium=feed-vse&utm_campaign=olomoucky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://olomoucky.denik.cz/images/api/image/1366x768/428/4282426b-df71-4295-8706-0b8ef25002cd.jpeg",
-    "region": "Olomoucký deník"
-  },
-  "bezpecnost": {
-    "titulek": "Alza musí zastavit doručování léků na předpis do boxů. Rozhodl o tom soud",
-    "odkaz": "https://www.denik.cz/cesko/alza-musi-zastavit-dorucovani-leku-na-predpis-do-boxu-rozhodl-o-tom-soud/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=cesko",
-    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/c87/c875a3b1-2913-4f35-a1c3-d0507328f858.jpeg",
+    "titulek": "Vzácný pohled v Brně. Po málo využívaných kolejích projel vlak, stály i šaliny",
+    "odkaz": "https://brnensky.denik.cz/zpravy-region/brno-vlak-vlecka-krenova-ulice-video/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/b53/b536356c-b397-48d4-a8c4-d2b2b2c72ab2.jpeg",
     "region": "Brněnský deník"
   },
   "vystavba": {
-    "titulek": "Začíná stavba D35 do Mohelnice. Jiný úsek dálnice se otvírá řidičům",
-    "odkaz": "https://www.denik.cz/regiony/vanocni-maraton-na-dalnici-d35-dorazila-k-litomysli-a-miri-k-mohelnici/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=regiony",
-    "obrazek": "https://www.denik.cz/images/api/image/1366x768/7d9/7d91d072-1ecd-4ac1-978f-0750c8683eeb.jpeg",
-    "region": "celostátní"
-  },
-  "verejne": {
-    "titulek": "Jediná žena ve vedení Kralup: Nová místostarostka o svých plánech i převaze mužů",
-    "odkaz": "https://melnicky.denik.cz/zpravy-region/kralupy-nad-vltavou-mistostarostka-rozhovor/?utm_source=rss&utm_medium=feed-vse&utm_campaign=melnicky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://melnicky.denik.cz/images/api/image/1366x768/9b8/9b8a4ef0-a445-4993-b514-3d71da99eadf.jpeg",
-    "region": "Mělnický deník"
+    "titulek": "ŘSD uzavřelo smlouvu na stavbu úseku D6 mezi Olšovými Vraty a Karlovými Vary",
+    "odkaz": "https://karlovarsky.denik.cz/zpravy-region/rsd-uzavrelo-smlouvu-na-stavbu-useku-d6-mezi-olsovymi-vraty-a-karlovymi-vary/?utm_source=rss&utm_medium=feed-vse&utm_campaign=karlovarsky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://karlovarsky.denik.cz/images/api/image/1366x768/ac9/ac9cacd0-4d01-4e9c-a58b-bb068e704fab.jpeg",
+    "region": "Karlovarský deník"
   },
   "investice": {
-    "titulek": "Tuzemské firmy mají chuť investovat. Některé ale narážejí na drahé úvěry",
-    "odkaz": "https://www.denik.cz/podnikani/tuzemske-firmy-maji-chut-investovat-nektere-ale-narazeji-na-drahe-uvery/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=podnikani",
-    "obrazek": "https://www.denik.cz/images/api/image/1366x768/3fd/3fdf2644-6c8a-4f83-aced-4c1892938a45.jpeg",
+    "titulek": "Rodinná firma zdobí vánoční stromy už 35 let. Zkrášlila i smrk z Nejdku",
+    "odkaz": "https://www.denik.cz/regiony/nejdek-vanocni-strom-anketa-deniku-vyzdoba-tomas-huttner/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=regiony",
+    "obrazek": "https://www.denik.cz/images/api/image/1366x768/cde/cde0b066-9400-4bba-942d-e80d77ac83dc.jpeg",
     "region": "celostátní"
+  },
+  "skolstvi": {
+    "titulek": "Ani bakterie, ani viry. Hygienici nevědí, co stojí za problémy studentů v Plzni",
+    "odkaz": "https://www.denik.cz/regiony/ani-bakterie-ani-viry-hygienici-nevedi-co-stoji-za-problemy-studentu-v-plzni/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=regiony",
+    "obrazek": "https://www.denik.cz/images/api/image/1366x768/fcf/fcf992ba-57fd-4709-b039-d6797ac6c49b.jpeg",
+    "region": "celostátní"
+  },
+  "bezpecnost": {
+    "titulek": "Osahávání na vánočních trzích v Brně? Událost jsme předali policii, říká radnice",
+    "odkaz": "https://brnensky.denik.cz/zpravy-region/brno-vanocni-trhy-osahavani-zeny-bezpecnostni-agentura-policie-slamova-hora/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/557/5575d5b7-6dad-4280-9761-69ba32f0b1bb.jpeg",
+    "region": "Brněnský deník"
+  },
+  "verejne": {
+    "titulek": "Stavba nového závodu na olomoucké tvarůžky dostala souhlas úřadu",
+    "odkaz": "https://olomoucky.denik.cz/zpravy-region/olomoucke-tvaruzky-aw-lostice-stavba-noveho-zavodu-retail-park-otevreni/?utm_source=rss&utm_medium=feed-vse&utm_campaign=olomoucky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://olomoucky.denik.cz/images/api/image/1366x768/1ae/1ae8f9c5-2cbc-43ce-9b0a-9e225a60f54e.jpeg",
+    "region": "Olomoucký deník"
   }
 };
