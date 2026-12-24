@@ -1,6 +1,6 @@
 // Denní titulky k tématům -- generuje .github/scripts/refresh-temata.js.
 // Přepisuje se každý den celý, neupravovat ručně (změny by se ztratily).
-// Vygenerováno: 2026-12-23T12:11:27.314Z
+// Vygenerováno: 2026-12-24T12:20:01.069Z
 window.TEMATA_LIVE = {
   "doprava": {
     "titulek": "Vzácný pohled v Brně. Po málo využívaných kolejích projel vlak, stály i šaliny",
@@ -9,21 +9,15 @@ window.TEMATA_LIVE = {
     "region": "Brněnský deník"
   },
   "vystavba": {
-    "titulek": "ŘSD uzavřelo smlouvu na stavbu úseku D6 mezi Olšovými Vraty a Karlovými Vary",
-    "odkaz": "https://karlovarsky.denik.cz/zpravy-region/rsd-uzavrelo-smlouvu-na-stavbu-useku-d6-mezi-olsovymi-vraty-a-karlovymi-vary/?utm_source=rss&utm_medium=feed-vse&utm_campaign=karlovarsky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://karlovarsky.denik.cz/images/api/image/1366x768/ac9/ac9cacd0-4d01-4e9c-a58b-bb068e704fab.jpeg",
-    "region": "Karlovarský deník"
-  },
-  "investice": {
-    "titulek": "Rodinná firma zdobí vánoční stromy už 35 let. Zkrášlila i smrk z Nejdku",
-    "odkaz": "https://www.denik.cz/regiony/nejdek-vanocni-strom-anketa-deniku-vyzdoba-tomas-huttner/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=regiony",
-    "obrazek": "https://www.denik.cz/images/api/image/1366x768/cde/cde0b066-9400-4bba-942d-e80d77ac83dc.jpeg",
-    "region": "celostátní"
+    "titulek": "Pardubice staví JV obchvat. Úleva pro Paramo? ŘSD zmínilo i termín další stavby",
+    "odkaz": "https://pardubicky.denik.cz/zpravy-region/jihovychodni-obchvat-pardubice-stavba-trasa-termin-paramo-sezemice/?utm_source=rss&utm_medium=feed-vse&utm_campaign=pardubicky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://pardubicky.denik.cz/images/api/image/1366x768/b83/b83abc41-693f-4d82-aa96-41039de37345.jpeg",
+    "region": "Pardubický deník"
   },
   "skolstvi": {
-    "titulek": "Ani bakterie, ani viry. Hygienici nevědí, co stojí za problémy studentů v Plzni",
-    "odkaz": "https://www.denik.cz/regiony/ani-bakterie-ani-viry-hygienici-nevedi-co-stoji-za-problemy-studentu-v-plzni/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=regiony",
-    "obrazek": "https://www.denik.cz/images/api/image/1366x768/fcf/fcf992ba-57fd-4709-b039-d6797ac6c49b.jpeg",
+    "titulek": "Koledy zazněly ve Stráži u Tachova. Kostel zaplnili žáci i jejich učitelé",
+    "odkaz": "https://tachovsky.denik.cz/zpravy-region/koledy-zaznely-ve-strazi-u-tachova-kostel-zaplnili-zaci-i-jejich-ucitele/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://www.denik.cz/images/api/image/1366x768/e84/e844bae6-f292-4085-82e8-48aa067b8be1.jpeg",
     "region": "celostátní"
   },
   "bezpecnost": {
@@ -32,10 +26,16 @@ window.TEMATA_LIVE = {
     "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/557/5575d5b7-6dad-4280-9761-69ba32f0b1bb.jpeg",
     "region": "Brněnský deník"
   },
+  "investice": {
+    "titulek": "Ve Vyškově otevřely prodejny Billa a ProSpánek, v Blansku nahradil Lidl Jysk",
+    "odkaz": "https://vyskovsky.denik.cz/zpravy-region/supermarket-billa-vyskov-prospanek-prodejny-jizni-morava-jysk-misto-lidlu-blansko-obchody-znojmo-hodonin/?utm_source=rss&utm_medium=feed-vse&utm_campaign=vyskovsky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://vyskovsky.denik.cz/images/api/image/1366x768/a70/a70bf6cb-5fd6-419c-a33f-a422bf63ef62.jpeg",
+    "region": "Vyškovský deník"
+  },
   "verejne": {
-    "titulek": "Stavba nového závodu na olomoucké tvarůžky dostala souhlas úřadu",
-    "odkaz": "https://olomoucky.denik.cz/zpravy-region/olomoucke-tvaruzky-aw-lostice-stavba-noveho-zavodu-retail-park-otevreni/?utm_source=rss&utm_medium=feed-vse&utm_campaign=olomoucky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://olomoucky.denik.cz/images/api/image/1366x768/1ae/1ae8f9c5-2cbc-43ce-9b0a-9e225a60f54e.jpeg",
-    "region": "Olomoucký deník"
+    "titulek": "Obchvat Moravských Budějovic kraj začne stavět v únoru. Stát bude 162 milionů",
+    "odkaz": "https://trebicsky.denik.cz/zpravy-region/obchvat-moravskych-budejovic-za-162-milionu-zacne-kraj-vysocina-stavet-v-unoru/?utm_source=rss&utm_medium=feed-vse&utm_campaign=trebicsky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://trebicsky.denik.cz/images/api/image/1366x768/249/24913bbf-f8f8-4ee2-b083-d4c61b1ca659.jpeg",
+    "region": "Třebíčský deník"
   }
 };
