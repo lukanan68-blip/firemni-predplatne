@@ -1,41 +1,41 @@
 // Denní titulky k tématům -- generuje .github/scripts/refresh-temata.js.
 // Přepisuje se každý den celý, neupravovat ručně (změny by se ztratily).
-// Vygenerováno: 2026-12-26T11:37:27.942Z
+// Vygenerováno: 2026-12-27T11:43:55.444Z
 window.TEMATA_LIVE = {
   "doprava": {
-    "titulek": "S violoncellem v trolejbusu jsem byl jako zjevení, říká brněnský mistr Zvěřina",
-    "odkaz": "https://brnensky.denik.cz/zpravy-region/brno-violoncello-jan-zverina-prague-cello-quartet-rozhovor/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/aa4/aa4dc18f-8bab-4308-ac74-ded5739c894c.jpeg",
-    "region": "Brněnský deník"
-  },
-  "skolstvi": {
-    "titulek": "Johan pomáhá učitelům zavádět dramatickou, taneční a pohybovou výchovu",
-    "odkaz": "https://plzensky.denik.cz/zpravy-region/johan-pomaha-ucitelum-zavadet-dramatickou-tanecni-a-pohybovou-vychovu/?utm_source=rss&utm_medium=feed-vse&utm_campaign=plzensky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://plzensky.denik.cz/images/api/image/1366x768/92e/92e1ee00-29e9-4cc5-9ebd-0538d5ad8648.jpeg",
-    "region": "Plzeňský deník"
-  },
-  "bezpecnost": {
-    "titulek": "Záběry jako z GTA 6. Řidič autobusu ujížděl policii, dálnice byla plná střepů",
-    "odkaz": "https://www.denik.cz/svet/singapur-autobus-policie-honicka/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=svet",
-    "obrazek": "https://www.denik.cz/images/api/image/1366x768/a3b/a3bc2b6b-19f8-4fa1-b8c6-a70283965fe2.jpeg",
-    "region": "celostátní"
-  },
-  "verejne": {
-    "titulek": "Hostina pro potřebné a lidi bez domova: Radnice Brna-střed měla přes 230 hostů",
-    "odkaz": "https://brnensky.denik.cz/zpravy-region/svatecni-hostina-pro-lidi-bez-domova-2026-radnice-brna-stred-uvitala-pres-230-hostu-komunita-santegidio/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/017/01764afb-b7cf-44e7-b903-e930144eef63.jpeg",
+    "titulek": "Hasiče o Vánocích na jihu Moravy zaměstnávaly dopravní nehody. Přibylo jich",
+    "odkaz": "https://brnensky.denik.cz/zpravy-region/hasici-zasahy-nehody-pozary-statistika-vanoce-svatky-2026/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/eed/eedacd23-bdbc-4f82-b9ad-1856bd852578.jpeg",
     "region": "Brněnský deník"
   },
   "investice": {
-    "titulek": "Obyvatelé Radobyčic se dočkají prodejny potravin, hotová může být do tří let",
-    "odkaz": "https://plzensky.denik.cz/zpravy-region/plzen-radobycice-nova-prodejna-projekt-dlazdena-ulice-developer-iko-stavby/?utm_source=rss&utm_medium=feed-vse&utm_campaign=plzensky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://plzensky.denik.cz/images/api/image/1366x768/4b7/4b76d2e6-a3e4-47d4-bbfe-fdaa20b790bf.jpeg",
+    "titulek": "Firma s téměř stoletou historií v Brně zdvojnásobila ztrátu",
+    "odkaz": "https://brnensky.denik.cz/zpravy-region/ztrata-dvojnasobek-historie-brno-tradice-100-let-slevarna-roucka/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/25e/25e0afeb-f63e-47c1-8e26-de4b339051bb.jpeg",
+    "region": "Brněnský deník"
+  },
+  "verejne": {
+    "titulek": "Škoda Group dodá Českým drahám sedm RegioPanterů pro Kraj Vysočina",
+    "odkaz": "https://plzensky.denik.cz/podnikani/skoda-group-ceske-drahy-dodavka-elektricke-vlaky-regiopanter-regionalni-trate-kraj-vysocina/?utm_source=rss&utm_medium=feed-vse&utm_campaign=plzensky.denik.cz&utm_content=podnikani",
+    "obrazek": "https://plzensky.denik.cz/images/api/image/1366x768/0cf/0cff0b23-54b3-448c-8f4b-0777c64479e8.jpeg",
+    "region": "Plzeňský deník"
+  },
+  "bezpecnost": {
+    "titulek": "Izrael provedl letecké útoky na východě Libanonu. Jeho prezident to odsoudil",
+    "odkaz": "https://www.denik.cz/svet/izrael-utoky-libanon/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=svet",
+    "obrazek": "https://www.denik.cz/images/api/image/1366x768/4cd/4cdaa906-4ce9-4157-920b-823b58cfa6e1.jpeg",
+    "region": "celostátní"
+  },
+  "skolstvi": {
+    "titulek": "Studentka z Plzně mumifikovala varana. Kvůli projektu se naučila číst hieroglyfy",
+    "odkaz": "https://plzensky.denik.cz/zpravy-region/studentka-z-plzne-mumifikovala-varana-kvuli-projektu-se-naucila-cist-hieroglyfy/?utm_source=rss&utm_medium=feed-vse&utm_campaign=plzensky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://plzensky.denik.cz/images/api/image/1366x768/20a/20a13f3b-01d0-4bb8-9e61-ee82ef7f7115.jpeg",
     "region": "Plzeňský deník"
   },
   "vystavba": {
-    "titulek": "Rok 2027 na Jihlavsku: Davis cup, přestavba mostu, obchvat i parkovací dům",
-    "odkaz": "https://jihlavsky.denik.cz/zpravy-region/tenisovy-davis-cup-2027-jihlava-obchvat-brtnice-nemocnice-parkovaci-dum-prestavba-mostu-znojemska-ulice/?utm_source=rss&utm_medium=feed-vse&utm_campaign=jihlavsky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://jihlavsky.denik.cz/images/api/image/1366x768/164/16468b99-dacf-4883-bed8-ef39722acb13.jpeg",
-    "region": "Jihlavský deník"
+    "titulek": "Realitní trh se mění. Bytů přibývá, kupující mohou usmlouvat i milion",
+    "odkaz": "https://www.denik.cz/ekonomika/cesko-bydleni-reality-prodej-pronajem-cena/?utm_source=rss&utm_medium=feed-vse&utm_campaign=vyskovsky.denik.cz&utm_content=ekonomika",
+    "obrazek": "https://vyskovsky.denik.cz/images/api/image/1366x768/8fb/8fbe58ed-f360-4a86-9b32-3b73bb4ff275.jpeg",
+    "region": "Vyškovský deník"
   }
 };
