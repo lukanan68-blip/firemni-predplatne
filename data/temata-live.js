@@ -1,41 +1,41 @@
 // Denní titulky k tématům -- generuje .github/scripts/refresh-temata.js.
 // Přepisuje se každý den celý, neupravovat ručně (změny by se ztratily).
-// Vygenerováno: 2026-12-28T14:06:35.708Z
+// Vygenerováno: 2026-12-29T13:27:46.479Z
 window.TEMATA_LIVE = {
   "doprava": {
-    "titulek": "TOP atrakce brněnských vánočních trhů: Anketu vyhrála Vánoční brněnská šalinka",
-    "odkaz": "https://brnensky.denik.cz/zpravy-region/top-atrakce-brnenskych-vanocnich-trhu-anketu-vyhrala-vanocni-brnenska-salinka/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/2e6/2e64d9df-eb73-47b6-8678-06538b3e2053.jpeg",
+    "titulek": "Dálnice v Česku v roce 2027: Které úseky se otevřou, kde se začne stavět",
+    "odkaz": "https://www.denik.cz/doprava/cesko-dalnice-move-useky-2027-vystavba/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=doprava",
+    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/2dd/2dd64ea8-05d7-423a-9d47-2496e34b3544.jpeg",
     "region": "Brněnský deník"
-  },
-  "vystavba": {
-    "titulek": "Realitní trh se mění. Bytů přibývá, kupující mohou usmlouvat i milion",
-    "odkaz": "https://www.denik.cz/ekonomika/cesko-bydleni-reality-prodej-pronajem-cena/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=ekonomika",
-    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/8fb/8fbe58ed-f360-4a86-9b32-3b73bb4ff275.jpeg",
-    "region": "Brněnský deník"
-  },
-  "skolstvi": {
-    "titulek": "Vánoční výstava na znojemské škole se nesla ve znamení chutí",
-    "odkaz": "https://znojemsky.denik.cz/zpravy-region/vanocni-vystava-znojmo-primetcka-skola/?utm_source=rss&utm_medium=feed-vse&utm_campaign=znojemsky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://znojemsky.denik.cz/images/api/image/1366x768/81e/81ed4555-141c-483e-8b2f-94c757bf4ee4.jpeg",
-    "region": "Znojemský deník"
   },
   "bezpecnost": {
-    "titulek": "Silné exploze a kouř vystřídalo hrobové ticho. V Havaně po útoku zavládla panika",
-    "odkaz": "https://www.denik.cz/svet/donald-trump-kuba-utok-usa-lide-panika/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=svet",
-    "obrazek": "https://www.denik.cz/images/api/image/1366x768/4ca/4ca4ba2d-a81f-4e3b-949a-af6a57cee9e5.jpeg",
-    "region": "celostátní"
+    "titulek": "Otec primátorky Brna, vězeň i šéf soudu. Známý právník se narodil před 100 lety",
+    "odkaz": "https://brnensky.denik.cz/zpravy-region/otec-primatorky-brna-vezen-i-sef-soudu-znamy-pravnik-se-narodil-pred-100-lety/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/434/434deed9-65e5-4d19-90a1-efff3a99a39a.jpeg",
+    "region": "Brněnský deník"
   },
   "investice": {
-    "titulek": "Liberecký rodák rozšiřuje hotelové impérium. Nově provozuje zámek u Vídně",
-    "odkaz": "https://liberecky.denik.cz/zpravy-region/liberecky-rodak-rozsiruje-hotelove-imperium-nove-provozuje-zamek-u-vidne/?utm_source=rss&utm_medium=feed-vse&utm_campaign=liberecky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://liberecky.denik.cz/images/api/image/1366x768/d85/d8512b5c-4772-496c-8f15-753ece11fc42.jpeg",
-    "region": "Liberecký deník"
+    "titulek": "Banky i prodejci lístků. Další české firmy čelí kyberútokům",
+    "odkaz": "https://www.denik.cz/cesko/kyberutoky-banky-goout/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=cesko",
+    "obrazek": "https://www.denik.cz/images/api/image/1366x768/0f0/0f0c1f24-8084-4846-b401-5aa1b4169aa6.jpeg",
+    "region": "celostátní"
   },
   "verejne": {
-    "titulek": "Karlovarský kraj propojí sportovní talenty s vrcholovým sportem",
-    "odkaz": "https://karlovarsky.denik.cz/zpravy-region/karlovarsky-kraj-propoji-sportovni-talenty-s-vrcholovym-sportem/?utm_source=rss&utm_medium=feed-vse&utm_campaign=karlovarsky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://karlovarsky.denik.cz/images/api/image/1366x768/60d/60de6b43-ca83-4e6b-b279-fb3ff83897bd.jpeg",
-    "region": "Karlovarský deník"
+    "titulek": "Česnek můžete sázet i teď. Zkušená zahradnice radí, s čím ho zkombinovat",
+    "odkaz": "https://www.denik.cz/zahrada/cesnek-sazeni-prosinec-leden/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=zahrada",
+    "obrazek": "https://www.denik.cz/images/api/image/1366x768/b16/b164f585-f072-4285-b1d0-18c757693460.jpeg",
+    "region": "celostátní"
+  },
+  "vystavba": {
+    "titulek": "Teplo Hlučín bude od ledna spravovat 826 bytů. Nájemné se kvůli převodu nemění",
+    "odkaz": "https://opavsky.denik.cz/zpravy-region/teplo-hlucin-od-ledna-spravuje-826-bytu-najemne-se-nemeni/?utm_source=rss&utm_medium=feed-vse&utm_campaign=opavsky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://opavsky.denik.cz/images/api/image/1366x768/0a8/0a8fb170-51e5-4952-b208-16eb54aeb2eb.jpeg",
+    "region": "Opavský deník"
+  },
+  "skolstvi": {
+    "titulek": "Při nehodě autobusu se studenty se zranilo 30 lidí. Policie navrhla obžalobu",
+    "odkaz": "https://www.denik.cz/nehody/autobus-nehoda-frydecko-mistecko-stare-hamry-policie-obzaloba-dva-lidi-firma/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=nehody",
+    "obrazek": "https://www.denik.cz/images/api/image/1366x768/8b9/8b9b83ef-7944-4a0a-8582-c613fe0cc615.jpeg",
+    "region": "celostátní"
   }
 };
