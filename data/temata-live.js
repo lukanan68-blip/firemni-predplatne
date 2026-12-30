@@ -1,6 +1,6 @@
 // Denní titulky k tématům -- generuje .github/scripts/refresh-temata.js.
 // Přepisuje se každý den celý, neupravovat ručně (změny by se ztratily).
-// Vygenerováno: 2026-12-29T13:27:46.479Z
+// Vygenerováno: 2026-12-30T12:44:36.844Z
 window.TEMATA_LIVE = {
   "doprava": {
     "titulek": "Dálnice v Česku v roce 2027: Které úseky se otevřou, kde se začne stavět",
@@ -8,34 +8,34 @@ window.TEMATA_LIVE = {
     "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/2dd/2dd64ea8-05d7-423a-9d47-2496e34b3544.jpeg",
     "region": "Brněnský deník"
   },
-  "bezpecnost": {
-    "titulek": "Otec primátorky Brna, vězeň i šéf soudu. Známý právník se narodil před 100 lety",
-    "odkaz": "https://brnensky.denik.cz/zpravy-region/otec-primatorky-brna-vezen-i-sef-soudu-znamy-pravnik-se-narodil-pred-100-lety/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/434/434deed9-65e5-4d19-90a1-efff3a99a39a.jpeg",
+  "skolstvi": {
+    "titulek": "Utrhnout hlavu a nacpat ji do rozkroku. Učitelé školy na Brněnsku čelí výhružkám",
+    "odkaz": "https://brnensky.denik.cz/zpravy-region/utrhnout-hlavu-a-nacpat-ji-do-rozkroku-ucitele-skoly-na-brnensku-celi-vyhruzkam/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/ac0/ac080b59-7bac-49c0-8f60-70c610674e63.jpeg",
     "region": "Brněnský deník"
   },
-  "investice": {
-    "titulek": "Banky i prodejci lístků. Další české firmy čelí kyberútokům",
-    "odkaz": "https://www.denik.cz/cesko/kyberutoky-banky-goout/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=cesko",
-    "obrazek": "https://www.denik.cz/images/api/image/1366x768/0f0/0f0c1f24-8084-4846-b401-5aa1b4169aa6.jpeg",
-    "region": "celostátní"
+  "vystavba": {
+    "titulek": "Mělnická válka proti balisetám se táhne jedenáct let. Stavba kruháku je odložena",
+    "odkaz": "https://melnicky.denik.cz/zpravy-region/melnicka-valka-proti-balisetam-se-tahne-jedenact-let-stavba-kruhaku-je-odlozena/?utm_source=rss&utm_medium=feed-vse&utm_campaign=melnicky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://melnicky.denik.cz/images/api/image/1366x768/d5f/d5fcd538-7bb1-43c9-ae26-045fa3b042e3.jpeg",
+    "region": "Mělnický deník"
+  },
+  "bezpecnost": {
+    "titulek": "Červenec, srpen a září na Plzeňsku? Vedro, opravené náměstí i svlečené hasičky",
+    "odkaz": "https://plzensky.denik.cz/zpravy-region/cervenec-az-zari-na-plzensku-alice-cooper/?utm_source=rss&utm_medium=feed-vse&utm_campaign=plzensky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://plzensky.denik.cz/images/api/image/1366x768/c47/c47389b7-47d6-44b4-80e6-b56ab0c9a03f.jpeg",
+    "region": "Plzeňský deník"
   },
   "verejne": {
-    "titulek": "Česnek můžete sázet i teď. Zkušená zahradnice radí, s čím ho zkombinovat",
-    "odkaz": "https://www.denik.cz/zahrada/cesnek-sazeni-prosinec-leden/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=zahrada",
-    "obrazek": "https://www.denik.cz/images/api/image/1366x768/b16/b164f585-f072-4285-b1d0-18c757693460.jpeg",
-    "region": "celostátní"
+    "titulek": "Obce mají řešit toulavé kočky. Starosta Němčovic upozorňuje na úskalí zákona",
+    "odkaz": "https://rokycansky.denik.cz/zpravy-region/toulave-kocky-zakon-obce-povinnosti-odchyt-kastrace-problemy-starosta-nemcovice-karel-ferschmann/?utm_source=rss&utm_medium=feed-vse&utm_campaign=plzensky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://plzensky.denik.cz/images/api/image/1366x768/c5d/c5d6c4e7-df15-4e33-bbcc-8dd7bd3389ad.jpeg",
+    "region": "Plzeňský deník"
   },
-  "vystavba": {
-    "titulek": "Teplo Hlučín bude od ledna spravovat 826 bytů. Nájemné se kvůli převodu nemění",
-    "odkaz": "https://opavsky.denik.cz/zpravy-region/teplo-hlucin-od-ledna-spravuje-826-bytu-najemne-se-nemeni/?utm_source=rss&utm_medium=feed-vse&utm_campaign=opavsky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://opavsky.denik.cz/images/api/image/1366x768/0a8/0a8fb170-51e5-4952-b208-16eb54aeb2eb.jpeg",
-    "region": "Opavský deník"
-  },
-  "skolstvi": {
-    "titulek": "Při nehodě autobusu se studenty se zranilo 30 lidí. Policie navrhla obžalobu",
-    "odkaz": "https://www.denik.cz/nehody/autobus-nehoda-frydecko-mistecko-stare-hamry-policie-obzaloba-dva-lidi-firma/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=nehody",
-    "obrazek": "https://www.denik.cz/images/api/image/1366x768/8b9/8b9b83ef-7944-4a0a-8582-c613fe0cc615.jpeg",
-    "region": "celostátní"
+  "investice": {
+    "titulek": "Znojemské školy dostanou nové technologie. Město investuje téměř milion korun",
+    "odkaz": "https://znojemsky.denik.cz/zpravy-region/znojmo-skoly-technologie-investice-milion/?utm_source=rss&utm_medium=feed-vse&utm_campaign=znojemsky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://znojemsky.denik.cz/images/api/image/1366x768/104/1045042f-abb7-4804-b2d2-54377ea1e2ec.jpeg",
+    "region": "Znojemský deník"
   }
 };
