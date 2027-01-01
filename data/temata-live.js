@@ -1,11 +1,17 @@
 // Denní titulky k tématům -- generuje .github/scripts/refresh-temata.js.
 // Přepisuje se každý den celý, neupravovat ručně (změny by se ztratily).
-// Vygenerováno: 2026-12-31T12:59:21.232Z
+// Vygenerováno: 2027-01-01T13:33:30.675Z
 window.TEMATA_LIVE = {
   "doprava": {
-    "titulek": "Krvavá D1 a vlající vlajka Česka a Moravy. Žlutý pes v Brně přilákal davy",
-    "odkaz": "https://brnensky.denik.cz/zpravy-region/brno-zluty-pes-ondrej-hejma-vystoupeni-koncert/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/050/050be383-6530-4154-8ee7-48da990375c5.jpeg",
+    "titulek": "Žena zůstala dva dny zavřená v autě na parkovišti, zemřela. Nikdo jí nepomohl",
+    "odkaz": "https://www.denik.cz/evropa/nemecko-mrtva-zena-v-aute/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=evropa",
+    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/322/322658b0-b9f3-4802-9948-fd03e73eeb7c.jpeg",
+    "region": "Brněnský deník"
+  },
+  "bezpecnost": {
+    "titulek": "Karel Janeček: Číslo 271 je klíčem k univerzu. AI může být naší záchranou",
+    "odkaz": "https://www.denik.cz/byznys-kafe/karel-janecek-cislo-271-je-klicem-k-univerzu-ai-muze-byt-nasi-zachranou/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=byznys-kafe",
+    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/81f/81f0d1f2-712d-4137-9c66-2b149bb2cdd1.jpeg",
     "region": "Brněnský deník"
   },
   "verejne": {
@@ -14,28 +20,22 @@ window.TEMATA_LIVE = {
     "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/641/641e82ec-df25-46da-91b3-98dd61d69008.jpeg",
     "region": "Brněnský deník"
   },
-  "vystavba": {
-    "titulek": "Vyškov opravil devět bytů za téměř pět milionů. Pokračuje postupná modernizace",
-    "odkaz": "https://vyskovsky.denik.cz/zpravy-region/vyskov-opravil-devet-bytu-pokracuje-postupna-modernizace-mestsky-bytovy-fond-bydleni-ve-vyskove/?utm_source=rss&utm_medium=feed-vse&utm_campaign=vyskovsky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://vyskovsky.denik.cz/images/api/image/1366x768/9d8/9d8158fe-45eb-4fbe-804c-b378f6f5fc15.jpeg",
-    "region": "Vyškovský deník"
-  },
   "skolstvi": {
-    "titulek": "Pohled dovnitř bývalé vyškovské školy ukazují fotky. Prodejem získá nové využití",
-    "odkaz": "https://vyskovsky.denik.cz/zpravy-region/budova-byvale-internatni-zdravotnicke-skoly-dedice-namesti-svobody-vyskov-pohled-dovnitr-fotky-prodej/?utm_source=rss&utm_medium=feed-vse&utm_campaign=vyskovsky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://vyskovsky.denik.cz/images/api/image/1366x768/584/58451195-417e-431d-8d08-374e745c871e.jpeg",
-    "region": "Vyškovský deník"
+    "titulek": "Kolik stojí autoškola na Mělnicku? Za rychlokurz zaplatíte až 35 tisíc korun",
+    "odkaz": "https://melnicky.denik.cz/zpravy-region/kolik-stoji-autoskola-na-melnicku-za-rychlokurz-zaplatite-az-35-tisic-korun/?utm_source=rss&utm_medium=feed-vse&utm_campaign=melnicky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://melnicky.denik.cz/images/api/image/1366x768/a3f/a3f5c76e-f203-4c88-9122-096b0f5ec74d.jpeg",
+    "region": "Mělnický deník"
   },
   "investice": {
-    "titulek": "V krůtím z prodejny Albert v Brně našli bakterie salmonely. Obchod se omluvil",
-    "odkaz": "https://brnensky.denik.cz/zpravy-region/v-krutim-z-prodejny-albert-v-brne-nasli-bakterie-salmonely-obchod-se-omluvil/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/655/655e5ee3-4f41-4820-8ef7-2d708adbe261.jpeg",
-    "region": "Brněnský deník"
+    "titulek": "Znojemské školy dostanou nové technologie. Město investuje téměř milion korun",
+    "odkaz": "https://znojemsky.denik.cz/zpravy-region/znojmo-skoly-technologie-investice-milion/?utm_source=rss&utm_medium=feed-vse&utm_campaign=znojemsky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://znojemsky.denik.cz/images/api/image/1366x768/104/1045042f-abb7-4804-b2d2-54377ea1e2ec.jpeg",
+    "region": "Znojemský deník"
   },
-  "bezpecnost": {
-    "titulek": "Červenec, srpen a září na Plzeňsku? Vedro, opravené náměstí i svlečené hasičky",
-    "odkaz": "https://plzensky.denik.cz/zpravy-region/cervenec-az-zari-na-plzensku-alice-cooper/?utm_source=rss&utm_medium=feed-vse&utm_campaign=plzensky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://plzensky.denik.cz/images/api/image/1366x768/df3/df341f15-b285-43c2-9378-9f40f835aaa1.jpeg",
-    "region": "Plzeňský deník"
+  "vystavba": {
+    "titulek": "Novoroční projev Filipa Turka: Urážel prezidenta, slíbil rychlou stavbu Dukovan",
+    "odkaz": "https://www.denik.cz/cesko/novorocni-projev-filip-turek-urazky-prezidenta-pavla-dostavba-dukovan/?utm_source=rss&utm_medium=feed-vse&utm_campaign=hradecky.denik.cz&utm_content=cesko",
+    "obrazek": "https://hradecky.denik.cz/images/api/image/1366x768/6d9/6d9fe955-03bd-421f-a7cd-4a448cda6731.jpeg",
+    "region": "Hradecký deník"
   }
 };
