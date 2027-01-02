@@ -1,41 +1,41 @@
 // Denní titulky k tématům -- generuje .github/scripts/refresh-temata.js.
 // Přepisuje se každý den celý, neupravovat ručně (změny by se ztratily).
-// Vygenerováno: 2027-01-01T13:33:30.675Z
+// Vygenerováno: 2027-01-02T12:06:09.074Z
 window.TEMATA_LIVE = {
   "doprava": {
-    "titulek": "Žena zůstala dva dny zavřená v autě na parkovišti, zemřela. Nikdo jí nepomohl",
-    "odkaz": "https://www.denik.cz/evropa/nemecko-mrtva-zena-v-aute/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=evropa",
-    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/322/322658b0-b9f3-4802-9948-fd03e73eeb7c.jpeg",
+    "titulek": "Silný vítr lámal stromy na jihu Moravy. Stály vlaky z Brna na Českou Třebovou",
+    "odkaz": "https://blanensky.denik.cz/zpravy-region/vitr-jizni-morava-stromy-zeleznice-problemy/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/1ca/1cade134-927d-4244-b780-d938f24bb045.jpeg",
     "region": "Brněnský deník"
   },
   "bezpecnost": {
-    "titulek": "Karel Janeček: Číslo 271 je klíčem k univerzu. AI může být naší záchranou",
-    "odkaz": "https://www.denik.cz/byznys-kafe/karel-janecek-cislo-271-je-klicem-k-univerzu-ai-muze-byt-nasi-zachranou/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=byznys-kafe",
-    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/81f/81f0d1f2-712d-4137-9c66-2b149bb2cdd1.jpeg",
+    "titulek": "Útoky na Írán zastavily lety. Návraty Čechů z dovolených se komplikují",
+    "odkaz": "https://www.denik.cz/cesko/utoky-na-iran-zastavily-lety-navraty-cechu-z-dovolenych-se-komplikuji/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=cesko",
+    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/a4a/a4a09115-dbd4-4a7c-b62a-83df73fb3465.jpeg",
     "region": "Brněnský deník"
   },
   "verejne": {
-    "titulek": "Brno v dlani má stopku. Úřad zabránil uzavření smlouvy za 50 milionů",
-    "odkaz": "https://brnensky.denik.cz/zpravy-region/brno-v-dlani-ma-stopku-urad-zabranil-uzavreni-smlouvy-za-50-milionu/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/641/641e82ec-df25-46da-91b3-98dd61d69008.jpeg",
+    "titulek": "Nejlepší místo k bydlení na Brněnsku: Velká nabídka i dražší byty, říká starosta",
+    "odkaz": "https://brnensky.denik.cz/zpravy-region/pohorelice-kvalita-zivota-bydleni-doprava-novak-starosta-rozhovor/?utm_source=rss&utm_medium=feed-vse&utm_campaign=brnensky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://brnensky.denik.cz/images/api/image/1366x768/38e/38eecdf9-27a9-4333-96f2-70192979bc24.jpeg",
     "region": "Brněnský deník"
   },
+  "vystavba": {
+    "titulek": "Dálniční stavby jsou na tom dobře, pokud nenarazí na špek, říká Budík",
+    "odkaz": "https://www.denik.cz/ekonomika/dalnicni-stavby-jsou-na-tom-dobre-pokud-nenarazi-na-spek-rika-budik/?utm_source=rss&utm_medium=feed-vse&utm_campaign=www.denik.cz&utm_content=ekonomika",
+    "obrazek": "https://www.denik.cz/images/api/image/1366x768/724/7247fb73-6b1b-42be-8a45-d6fd3d36bdbe.jpeg",
+    "region": "celostátní"
+  },
   "skolstvi": {
-    "titulek": "Kolik stojí autoškola na Mělnicku? Za rychlokurz zaplatíte až 35 tisíc korun",
-    "odkaz": "https://melnicky.denik.cz/zpravy-region/kolik-stoji-autoskola-na-melnicku-za-rychlokurz-zaplatite-az-35-tisic-korun/?utm_source=rss&utm_medium=feed-vse&utm_campaign=melnicky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://melnicky.denik.cz/images/api/image/1366x768/a3f/a3f5c76e-f203-4c88-9122-096b0f5ec74d.jpeg",
-    "region": "Mělnický deník"
+    "titulek": "Vzdělávací centrum jihlavského muzea má zpoždění. Otevře se zřejmě v únoru",
+    "odkaz": "https://jihlavsky.denik.cz/zpravy-region/vzdelavaci-centrum-jihlavskeho-muzea-ma-zpozdeni-otevre-se-zrejme-v-unoru/?utm_source=rss&utm_medium=feed-vse&utm_campaign=jihlavsky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://jihlavsky.denik.cz/images/api/image/1366x768/46e/46eee528-a067-4639-8153-3c6201909867.jpeg",
+    "region": "Jihlavský deník"
   },
   "investice": {
-    "titulek": "Znojemské školy dostanou nové technologie. Město investuje téměř milion korun",
-    "odkaz": "https://znojemsky.denik.cz/zpravy-region/znojmo-skoly-technologie-investice-milion/?utm_source=rss&utm_medium=feed-vse&utm_campaign=znojemsky.denik.cz&utm_content=zpravy-region",
-    "obrazek": "https://znojemsky.denik.cz/images/api/image/1366x768/104/1045042f-abb7-4804-b2d2-54377ea1e2ec.jpeg",
-    "region": "Znojemský deník"
-  },
-  "vystavba": {
-    "titulek": "Novoroční projev Filipa Turka: Urážel prezidenta, slíbil rychlou stavbu Dukovan",
-    "odkaz": "https://www.denik.cz/cesko/novorocni-projev-filip-turek-urazky-prezidenta-pavla-dostavba-dukovan/?utm_source=rss&utm_medium=feed-vse&utm_campaign=hradecky.denik.cz&utm_content=cesko",
-    "obrazek": "https://hradecky.denik.cz/images/api/image/1366x768/6d9/6d9fe955-03bd-421f-a7cd-4a448cda6731.jpeg",
-    "region": "Hradecký deník"
+    "titulek": "Kladrubský hřebčín a jeho pobočky letos navštívilo 73 631 lidí, méně než loni",
+    "odkaz": "https://pardubicky.denik.cz/zpravy-region/kladrubsky-hrebcin-a-jeho-pobocky-letos-navstivilo-73-631-lidi-mene-nez-loni/?utm_source=rss&utm_medium=feed-vse&utm_campaign=pardubicky.denik.cz&utm_content=zpravy-region",
+    "obrazek": "https://pardubicky.denik.cz/images/api/image/1366x768/e95/e95e5714-d384-4837-b430-557383669479.jpeg",
+    "region": "Pardubický deník"
   }
 };
